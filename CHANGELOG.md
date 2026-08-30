@@ -12,3 +12,9 @@ All notable changes to VendorLedger. Format: Keep a Changelog; versioning: SemVe
   warnings-as-errors, .NET analyzers, code style in build); angular-eslint + Prettier.
 - CI pipeline (`ci.yml`): .NET build/test, Angular lint/format-check/build, CodeQL
   (C# + JS/TS), gitleaks; CI badge in README.
+- API skeleton: `GET /api/v1/hello` behind JWT bearer auth (authority/audience bound
+  from `Auth` config via `AuthOptions`; placeholders until Entra External ID exists),
+  anonymous `/healthz` liveness probe, `ApiResult<T>` envelope, global exception
+  handler, global fallback authorization policy (fail closed), Development-only
+  header-based test authentication with a startup guard + tests preventing it outside
+  Development; WebApplicationFactory integration tests.

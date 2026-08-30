@@ -26,3 +26,4 @@ Stronger platform story and one analytics home; accept minutes-scale extraction 
 (mitigated by async UX) and Free Edition constraints: verify ai_extract availability in
 the walking skeleton; portfolio workspace holds synthetic/anonymized data only
 (non-commercial terms); production use would move to a paid workspace.
+Validated 2026-08-30: ai_extract on Free Edition returned all four fields correctly from invoice text in the SQL editor (~9.5s); numeric fields return as currency strings, normalized in the .NET mapper.

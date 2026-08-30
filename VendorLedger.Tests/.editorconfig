@@ -1,0 +1,6 @@
+# Test-project overrides (inherits the root .editorconfig).
+
+[*.cs]
+# Underscore-separated test names (Method_Scenario_Expectation) are the xUnit
+# convention; CA1707 is meant for shipping APIs, not test methods.
+dotnet_diagnostic.CA1707.severity = none

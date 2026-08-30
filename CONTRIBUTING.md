@@ -14,8 +14,9 @@ Review criteria for every change, including (especially) AI-generated ones.
 - Layout: Config / Common / Entity / Business / WebApi / Tests; dependencies point inward.
 - Business logic only in Business logic classes; repositories are internal data access
   implementing IRepository<T,TKey> via BaseRepository; controllers are pass-throughs.
-- ApiResult<T> envelope; global exception + authorization filters; [AllowAnonymous] only
-  on health endpoints with a justifying comment.
+- ApiResult<T> envelope; global exception handler + global fallback authorization policy
+  (fails closed for every endpoint type, not just MVC); [AllowAnonymous] only on health
+  endpoints with a justifying comment.
 - Nullable enabled; warnings as errors; analyzers on; async end-to-end with
   CancellationToken; no async void; no .Result/.Wait().
 - EF Core: migrations reviewed like code; no unparameterized SQL; the global tenant
