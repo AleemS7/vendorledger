@@ -5,8 +5,8 @@ completes them. New ideas land at the bottom of Later, never in the current mile
 
 ## v0.1 Walking skeleton
 - [x] Scaffold solution + Angular workspace; build green; commit
-- [ ] .editorconfig, analyzers, warnings-as-errors; ESLint/Prettier configured
-- [ ] CI workflow: build → test → lint → CodeQL → gitleaks; badge in README; branch protection on
+- [x] .editorconfig, analyzers, warnings-as-errors; ESLint/Prettier configured
+- [x] CI workflow: build → test → lint → CodeQL → gitleaks; badge in README; branch protection on
 - [ ] Manual: Azure free account + Entra External ID tenant; app registrations (SPA + API); document IDs in infra/README
 - [ ] Manual: Databricks Free Edition; run ai_extract smoke test on a real invoice in SQL editor; record result in docs/adr/0002 consequences
 - [ ] Hello endpoint behind JWT auth; /healthz anonymous; ApiResult<T> + global filters in place

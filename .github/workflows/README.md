@@ -1,4 +1,4 @@
 # .github/workflows/
 
-Placeholder. `ci.yml` (build → test → lint → CodeQL → gitleaks) and `deploy.yml`
-land in v0.1 — see BACKLOG.md and docs/04-architecture.md.
+- `ci.yml` — build → test → lint → CodeQL → gitleaks (see CONTRIBUTING.md).
+- `deploy.yml` — placeholder; lands with the Bicep/deploy backlog item in v0.1.

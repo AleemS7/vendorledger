@@ -1,5 +1,7 @@
 # VendorLedger
 
+[![ci](https://github.com/AleemS7/vendorledger/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AleemS7/vendorledger/actions/workflows/ci.yml)
+
 Multi-tenant vendor invoice and spend management with AI-assisted invoice extraction.
 
 Built for a residential renovation firm managing 13+ properties and dozens of
