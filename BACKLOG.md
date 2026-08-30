@@ -4,7 +4,7 @@ Working agreement: one item = one branch = one PR. Tick items in the same commit
 completes them. New ideas land at the bottom of Later, never in the current milestone.
 
 ## v0.1 Walking skeleton
-- [ ] Scaffold solution + Angular workspace; build green; commit
+- [x] Scaffold solution + Angular workspace; build green; commit
 - [ ] .editorconfig, analyzers, warnings-as-errors; ESLint/Prettier configured
 - [ ] CI workflow: build → test → lint → CodeQL → gitleaks; badge in README; branch protection on
 - [ ] Manual: Azure free account + Entra External ID tenant; app registrations (SPA + API); document IDs in infra/README

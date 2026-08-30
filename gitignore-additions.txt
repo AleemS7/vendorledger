@@ -1,8 +1,0 @@
-# ── Append to the GitHub-generated VisualStudio .gitignore, then delete this file ──
-node_modules/
-dist/
-.angular/
-npm-debug.log*
-*.env
-appsettings.*.Local.json
-.databricks/
