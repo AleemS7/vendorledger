@@ -1,6 +1,13 @@
 @VendorLedger.WebApi_HostAddress = http://localhost:5136
 
-GET {{VendorLedger.WebApi_HostAddress}}/weatherforecast/
+### Liveness probe — anonymous
+GET {{VendorLedger.WebApi_HostAddress}}/healthz
+
+### Hello — 401 without auth
+GET {{VendorLedger.WebApi_HostAddress}}/api/v1/hello
 Accept: application/json
 
-###
+### Hello — 200 with the Development-only Test scheme
+GET {{VendorLedger.WebApi_HostAddress}}/api/v1/hello
+Accept: application/json
+Authorization: Test alice

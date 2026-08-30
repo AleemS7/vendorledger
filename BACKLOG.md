@@ -9,7 +9,7 @@ completes them. New ideas land at the bottom of Later, never in the current mile
 - [x] CI workflow: build → test → lint → CodeQL → gitleaks; badge in README; branch protection on
 - [ ] Manual: Azure free account + Entra External ID tenant; app registrations (SPA + API); document IDs in infra/README
 - [ ] Manual: Databricks Free Edition; run ai_extract smoke test on a real invoice in SQL editor; record result in docs/adr/0002 consequences
-- [ ] Hello endpoint behind JWT auth; /healthz anonymous; ApiResult<T> + global filters in place
+- [x] Hello endpoint behind JWT auth; /healthz anonymous; ApiResult<T> + global filters in place
 - [ ] Angular shell: MSAL login, authenticated call to hello endpoint, Material layout
 - [ ] Bicep: SQL (free offer), App Service F1, SWA, Key Vault, App Insights; deploy workflow
 - [ ] Tenant + AppUser entities; first EF migration applied to Azure SQL
